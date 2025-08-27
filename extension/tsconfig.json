@@ -1,0 +1,59 @@
+{
+	"compilerOptions": {
+		// Use latest ECMAScript features
+		"target": "ES2022",
+		"module": "ESNext",
+		"lib": [
+			"ES2022",
+			"DOM",
+			"DOM.Iterable"
+		],
+		// React JSX configuration
+		"jsx": "react-jsx",
+		// Module resolution for imports
+		"moduleResolution": "bundler",
+		"resolveJsonModule": true,
+		"allowSyntheticDefaultImports": true,
+		"esModuleInterop": true,
+		// Strict type checking for safety
+		"strict": true,
+		"noUnusedLocals": false,
+		"noUnusedParameters": false,
+		"noImplicitReturns": true,
+		"noFallthroughCasesInSwitch": true,
+		"noUncheckedIndexedAccess": true,
+		// Path aliases for cleaner imports
+		"baseUrl": ".",
+		"paths": {
+			"@/*": [
+				"src/*"
+			],
+			"@/types/*": [
+				"src/types/*"
+			],
+			"@/services/*": [
+				"src/services/*"
+			],
+			"@/components/*": [
+				"src/components/*"
+			]
+		},
+		// Output configuration
+		"skipLibCheck": true,
+		"forceConsistentCasingInFileNames": true,
+		// Chrome extension types
+		"types": [
+			"chrome"
+		]
+	},
+	// Include all TypeScript files in src
+	"include": [
+		"src/**/*"
+	],
+	// Exclude build artifacts and dependencies
+	"exclude": [
+		"node_modules",
+		"dist",
+		"build"
+	]
+}
